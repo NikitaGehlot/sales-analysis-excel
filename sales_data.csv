@@ -1,0 +1,11 @@
+Order_ID,Product,Price,Quantity,Month,City
+1,Mobile Cover,299,2,January,Pune
+2,Earphones,499,1,January,Mumbai
+3,Water Bottle,199,3,February,Pune
+4,Mobile Cover,299,1,February,Nashik
+5,Laptop Stand,999,1,March,Mumbai
+6,Earphones,499,2,March,Pune
+7,Mobile Cover,299,4,March,Nashik
+8,Water Bottle,199,2,April,Mumbai
+9,Laptop Stand,999,1,April,Pune
+10,Earphones,499,3,April,Nashik
